@@ -21,7 +21,7 @@ class EnvObjectMapperFactoryTest extends TestCase
     {
         $factory = new EnvObjectMapperFactory();
 
-        $container = $this->createMock(ContainerInterface::class);
+        $container = $this->createStub(ContainerInterface::class);
 
         $configuration = $factory($container, Configuration::class);
 
@@ -35,7 +35,7 @@ class EnvObjectMapperFactoryTest extends TestCase
 
         $factory = new EnvObjectMapperFactory();
 
-        $container = $this->createMock(ContainerInterface::class);
+        $container = $this->createStub(ContainerInterface::class);
 
         $factory($container, 'ThisIsNotAClass');
     }

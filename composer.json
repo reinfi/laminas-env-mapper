@@ -25,9 +25,9 @@
         "crell/envmapper": "^1.1"
     },
     "require-dev": {
-        "symplify/easy-coding-standard": "^12.1",
-        "phpstan/phpstan": "^1.10",
-        "phpunit/phpunit": "^10.5"
+        "symplify/easy-coding-standard": "^13.3",
+        "phpstan/phpstan": "^2.4",
+        "phpunit/phpunit": "^13.5"
     },
     "scripts": {
         "cs-check": "ecs check",
