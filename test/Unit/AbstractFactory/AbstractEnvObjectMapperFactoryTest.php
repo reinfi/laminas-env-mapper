@@ -22,7 +22,7 @@ class AbstractEnvObjectMapperFactoryTest extends TestCase
     {
         $factory = new AbstractEnvObjectMapperFactory();
 
-        $container = $this->createMock(ContainerInterface::class);
+        $container = $this->createStub(ContainerInterface::class);
 
         self::assertTrue($factory->canCreate($container, ConfigurationWithInterface::class));
         self::assertFalse($factory->canCreate($container, Configuration::class));
@@ -32,7 +32,7 @@ class AbstractEnvObjectMapperFactoryTest extends TestCase
     {
         $factory = new AbstractEnvObjectMapperFactory();
 
-        $container = $this->createMock(ContainerInterface::class);
+        $container = $this->createStub(ContainerInterface::class);
 
         $configuration = $factory($container, ConfigurationWithInterface::class);
 
@@ -46,7 +46,7 @@ class AbstractEnvObjectMapperFactoryTest extends TestCase
 
         $factory = new AbstractEnvObjectMapperFactory();
 
-        $container = $this->createMock(ContainerInterface::class);
+        $container = $this->createStub(ContainerInterface::class);
 
         $factory($container, 'ThisIsNotAClass');
     }

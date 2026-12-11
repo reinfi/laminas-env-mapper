@@ -8,5 +8,5 @@ return ECSConfig::configure()
     ->withPaths([
         __DIR__ . '/src/',
         __DIR__ . '/test/',
-    ])->withPreparedSets(psr12: true, common: true, symplify: true)
+    ])->withPreparedSets(psr12: true, common: true, cleanCode: true)
     ->withRootFiles();
